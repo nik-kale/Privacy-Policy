@@ -30,6 +30,13 @@ browser's time zone alone; nothing is looked up or sent.
 When the user picks a photo to make a palette, Northlight reads it in the page, keeps only the resulting
 colors, and does not store or send the photo.
 
+## Desktop wallpaper pictures
+
+Saving a desktop wallpaper draws the current background in the page and saves it as a picture in the
+browser's downloads folder. Nothing is uploaded. If the user chooses to include all screens, Chrome
+asks for permission to see the connected screens; Northlight reads only their sizes, positions, pixel
+density, and names to size each picture, and does not store or send them.
+
 ## Optional Chrome Sync
 
 Chrome Sync is off by default. If the user enables it, Northlight stores only these small values in
