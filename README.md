@@ -2,7 +2,7 @@
 
 Privacy policies for browser extensions by Nik Kale.
 
-- [Elk New Tab](ELK-NEW-TAB-PRIVACY.md)
+- [Northlight (formerly Elk New Tab)](ELK-NEW-TAB-PRIVACY.md)
 - [Nanotations](NANOTATIONS-PRIVACY.md)
 
 This repository contains public privacy documents. Extension source code is maintained separately.
